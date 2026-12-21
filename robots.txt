@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://psjangdg.github.io/sitemap.xml
+Sitemap: https://psjangdg.github.io/ssum-japanese/sitemap.xml
+Sitemap: https://psjangdg.github.io/ao-korea-guide/sitemap.xml

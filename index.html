@@ -5,15 +5,177 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-adsense-account" content="ca-pub-7383660614927132" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7383660614927132" crossorigin="anonymous"></script>
-  <title>썸타는 일본어 — 일본 여행 실전 말걸기·플러팅 회화 카드</title>
-  <meta http-equiv="refresh" content="0; url=/ssum-japanese/" />
-  <link rel="canonical" href="https://psjangdg.github.io/ssum-japanese/" />
+  <title>여행 회화·가이드 허브 — 썸타는 일본어 · アオの韓国旅行ナビ</title>
+  <meta name="description" content="일본 여행 실전 회화 카드 「썸타는 일본어」와 일본인을 위한 한국 여행 가이드 「アオの韓国旅行ナビ」를 한곳에서 연결하는 허브 페이지입니다." />
+  <meta property="og:title" content="여행 회화·가이드 허브 — 썸타는 일본어 · アオの韓国旅行ナビ" />
+  <meta property="og:description" content="일본 여행을 떠나는 한국인을 위한 일본어 회화·매너 카드와, 한국을 찾는 일본인을 위한 여행 가이드 두 서비스를 안내합니다." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://psjangdg.github.io/" />
+  <link rel="canonical" href="https://psjangdg.github.io/" />
+  <style>
+    :root {
+      --bg: #111217;
+      --bg-elev: #191B23;
+      --card: #1F222C;
+      --line: rgba(255, 243, 224, 0.12);
+      --text: #F7F3EC;
+      --sub: #C4BEB3;
+      --muted: #8E897F;
+      --amber: #FF9F43;
+      --coral: #FF6B81;
+      --navy: #0a1120;
+      --gold: #ffcf3f;
+      --mint: #2bd6a3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 0 16px 48px;
+      background: radial-gradient(900px 480px at 85% -10%, rgba(255, 159, 67, 0.14), transparent 60%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 18px 0 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.01em; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 11px;
+      display: grid; place-items: center;
+      background: linear-gradient(145deg, var(--amber), var(--coral));
+      color: #1b1206; font-weight: 900; font-size: 18px;
+    }
+    .top-nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; }
+    .top-nav a { color: var(--sub); text-decoration: none; }
+    .top-nav a:hover { color: var(--amber); }
+    .hero { padding: 40px 0 8px; }
+    .kicker { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--amber); margin-bottom: 8px; }
+    .hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.3; margin: 0 0 12px; font-weight: 900; }
+    .hero p { color: var(--sub); font-size: 16px; max-width: 720px; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin: 30px 0 8px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card.ssum { border-top: 4px solid var(--amber); }
+    .card.ao { border-top: 4px solid var(--gold); background: linear-gradient(180deg, #131c31, var(--card) 40%); }
+    .badge { align-self: flex-start; font-size: 11.5px; font-weight: 800; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--sub); }
+    .card.ssum .badge { color: #ffd7ad; border-color: rgba(255, 159, 67, 0.45); background: rgba(255, 159, 67, 0.12); }
+    .card.ao .badge { color: #ffe9a8; border-color: rgba(255, 207, 63, 0.45); background: rgba(255, 207, 63, 0.12); }
+    .card h2 { margin: 2px 0 0; font-size: 22px; line-height: 1.35; }
+    .card.ssum h2 { color: var(--amber); }
+    .card.ao h2 { color: var(--gold); }
+    .card p { margin: 0; color: var(--sub); font-size: 14.5px; }
+    .cta {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: 2px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .card.ssum .cta { background: var(--amber); color: #1d1203; }
+    .card.ao .cta { background: var(--gold); color: #201500; }
+    .links { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 2px; border-top: 1px solid var(--line); padding-top: 12px; }
+    .links li a { display: block; padding: 6px 2px; color: var(--text); text-decoration: none; font-size: 14px; }
+    .links li a:hover { text-decoration: underline; }
+    .card.ssum .links li a:hover { color: var(--amber); }
+    .card.ao .links li a:hover { color: var(--gold); }
+    .panel {
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px 20px;
+      margin-top: 22px;
+    }
+    .panel h2 { font-size: 19px; margin: 0 0 10px; }
+    .panel p { color: var(--sub); font-size: 14.5px; margin: 0 0 10px; }
+    .panel p:last-child { margin-bottom: 0; }
+    .panel a { color: var(--amber); }
+    footer { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; }
+    footer a { color: var(--sub); }
+  </style>
 </head>
-<body style="margin:0;padding:24px;background:#111217;color:#F7F3EC;font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;line-height:1.7;">
-  <main style="max-width:640px;margin:0 auto;">
-    <h1 style="color:#FF9F43;font-size:22px;">썸타는 일본어</h1>
-    <p>일본 여행 실전 말걸기·플러팅 회화 카드로 이동합니다…</p>
-    <p><a href="/ssum-japanese/" style="color:#FF9F43;">바로 이동하기 →</a></p>
-  </main>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">旅</span><span>여행 회화·가이드 허브</span></div>
+      <nav class="top-nav" aria-label="사이트 이동">
+        <a href="#ssum">썸타는 일본어</a>
+        <a href="#ao">アオの韓国旅行ナビ</a>
+        <a href="#about">소개·문의</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="kicker">TRAVEL PHRASE &amp; GUIDE HUB</span>
+      <h1>일본 여행과 한국 여행,<br />두 언어권의 여행 가이드를 한곳에서</h1>
+      <p>일본을 찾는 한국 여행자를 위한 실전 일본어 회화 카드 <strong>「썸타는 일본어」</strong>와, 한국을 찾는 일본 여행자를 위한 <strong>「アオの韓国旅行ナビ」</strong>를 운영하고 있습니다. 두 서비스 모두 회원가입 없이 무료로 사용할 수 있습니다.</p>
+    </section>
+
+    <section class="cards" aria-label="서비스 소개">
+      <article class="card ssum" id="ssum">
+        <span class="badge">일본 여행 · 한국어</span>
+        <h2>💘 썸타는 일본어</h2>
+        <p>일본 이자카야·바·카페·거리에서 현지인과 자연스럽게 말을 트는 실전 일본어 회화 카드와 호감 매너, 비호감 행동, LINE 교환 팁을 정리한 무료 모바일 회화 수첩입니다. 100개의 상황별 멘트에 일본어 원문·히라가나·한국어 독음·발음 듣기와 크게 보기 기능이 들어 있습니다.</p>
+        <a class="cta" href="/ssum-japanese/">썸타는 일본어 바로가기 →</a>
+        <ul class="links" aria-label="썸타는 일본어 주요 페이지">
+          <li><a href="/ssum-japanese/">🏠 회화 카드 메인</a></li>
+          <li><a href="/ssum-japanese/guide-izakaya.html">🍶 이자카야 완전 가이드 — 오토시·주문·계산·매너</a></li>
+          <li><a href="/ssum-japanese/guide-line.html">💬 LINE·인스타 교환과 연락 매너</a></li>
+          <li><a href="/ssum-japanese/guide-manners.html">🙇 비호감 행동과 문화 매너</a></li>
+          <li><a href="/ssum-japanese/guide-regions.html">🗾 지역별 밤문화 가이드</a></li>
+          <li><a href="/ssum-japanese/faq.html">❓ 이용 가이드 &amp; FAQ</a></li>
+          <li><a href="/ssum-japanese/privacy.html">🔒 개인정보처리방침</a></li>
+        </ul>
+      </article>
+
+      <article class="card ao" id="ao">
+        <span class="badge">韓国旅行 · 日本語</span>
+        <h2>アオの韓国旅行ナビ</h2>
+        <p lang="ja">韓国旅行の「困った」を1ページで解決する日本語ガイドです。指さし注文と韓国語音声、ウォン↔円の計算、地下鉄出口、WOWPASS・T-money、オリーブヤング・薬局・免税、タクシー、緊急連絡先、必須アプリ、掲示板までまとめています。</p>
+        <a class="cta" href="/ao-korea-guide/">アオの韓国旅行ナビ 바로가기 →</a>
+        <ul class="links" aria-label="アオの韓国旅行ナビ 주요 페이지">
+          <li><a href="/ao-korea-guide/">🏠 サイトメイン</a></li>
+          <li><a href="/ao-korea-guide/guide-subway.html">🚇 ソウル地下鉄 出口・乗り換え完全ガイド</a></li>
+          <li><a href="/ao-korea-guide/guide-payment.html">💳 韓国 交通・決済・両替 完全ガイド</a></li>
+          <li><a href="/ao-korea-guide/guide-ordering.html">🍽️ レストラン・カフェ・キオスク 注文ガイド</a></li>
+          <li><a href="/ao-korea-guide/guide-shopping.html">🧴 オリーブヤング・薬局・免税 完全ガイド</a></li>
+          <li><a href="/ao-korea-guide/faq.html">❓ よくある質問（FAQ）</a></li>
+          <li><a href="/ao-korea-guide/privacy.html">🔒 プライバシーポリシー</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="panel" id="about">
+      <h2>소개 및 운영자 문의</h2>
+      <p>이 페이지는 <strong>썸타는 일본어</strong>와 <strong>アオの韓国旅行ナビ</strong> 두 여행 웹서비스를 연결하는 허브 페이지입니다. 두 사이트는 여행 중 바로 꺼내 쓸 수 있는 실전 회화와 현지 정보를 무료로 제공하며, 콘텐츠 품질을 높이기 위해 꾸준히 업데이트하고 있습니다.</p>
+      <p>사이트에 대한 건의·오류 제보·광고 및 제휴 문의는 아래 이메일로 보내 주세요.<br />
+        <strong>운영자 문의:</strong> <a href="mailto:happy.ao.lee@gmail.com">happy.ao.lee@gmail.com</a></p>
+      <p><strong>개인정보처리방침:</strong> <a href="/ssum-japanese/privacy.html">썸타는 일본어 개인정보처리방침</a> · <a href="/ao-korea-guide/privacy.html">アオの韓国旅行ナビ プライバシーポリシー</a></p>
+    </section>
+
+    <footer>
+      <span>© 2026 여행 회화·가이드 허브 · 썸타는 일본어 · アオの韓国旅行ナビ</span>
+      <span>문의: <a href="mailto:happy.ao.lee@gmail.com">happy.ao.lee@gmail.com</a></span>
+    </footer>
+  </div>
 </body>
 </html>
